@@ -1,0 +1,13 @@
+# 12- Simulated USSD Menu Interaction
+print("\n12. Simulated USSD Menu Interaction\n")
+print("Dear Valued Customer, Welcome to Farfesadee Communications Services.")
+ussd_code = input("To access this service, kindly dial your USSD code (e.g: *469#): ")
+print("\n   Main Menu\n1. Check Balance\n2. Buy Airtime\n3. Buy Airtime\n4. Exit")
+selection = input("\nKindly select your preferred option (1,2,3,4): ")
+print(f"\nYou selected option {selection}.")
+amount = float(input("\nEnter amount in Naira: "))
+print("\nTransaction Summary: ")
+print("USSD code: " + ussd_code)
+print(f"Selected Option: {selection}")
+print(f"Amount: #{amount:,.2f}k")
+print("\nThank you for using this service.")

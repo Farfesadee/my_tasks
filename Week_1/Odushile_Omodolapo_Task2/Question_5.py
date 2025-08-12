@@ -1,0 +1,6 @@
+# 5- Daily Market Report Ask the user to input:")
+print("\n5. Daily Market Report.\n")
+market_name = input("What is the name of this market?: ")
+number_of_traders = input("What is the total number of traders in this market?: ")
+daily_revenue_in_naira = float(input("What is total revenue generated daily in this market?: "))
+print(f"#{daily_revenue_in_naira:,.2f}k")
