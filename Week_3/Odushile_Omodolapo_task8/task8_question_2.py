@@ -12,10 +12,10 @@
 print("\t===Federal Government Scholarship===")
 print("\nEnroll for the ongoing Federal Government Scholarship by supplying either a (Yes or No) to the following info.")
 
-citizenship = input("Are you a citizen of Nigeria?: ")
-enrollment = input("Are you a registered full-time Undergraduate student in a recognized Nigerian University?: ")
-other_scholarship = input("Are you a current beneficiary of any scholarship programs from the Oil and Gas industry, whether national or international?: ")
-academic_qualification = input("Do you have have at least five credits in your O' Level result (Mathematics and English inclusive)?: ")
+citizenship = input("Are you a citizen of Nigeria?: ").title()
+enrollment = input("Are you a registered full-time Undergraduate student in a recognized Nigerian University?: ").title()
+other_scholarship = input("Are you a current beneficiary of any scholarship programs from the Oil and Gas industry, whether national or international?: ").title()
+academic_qualification = input("Do you have have at least five credits in your O' Level result (Mathematics and English inclusive)?: ").title()
 
 eligibility = (citizenship == "Yes") and (enrollment == "Yes") and (other_scholarship == "No") and (academic_qualification == "Yes")
 result = {True: "Congratulations, you are eligible for the scholarship, kindly check your mail for further steps.", False: "Sorry you are not eligible for this scholarship, try again some other time."}
